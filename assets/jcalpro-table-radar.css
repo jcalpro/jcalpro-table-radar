@@ -1,0 +1,88 @@
+/* JCALPRO Table Radar — admin-page styles only. */
+.jcalpro-radar {
+    --jr-bg: #0d1925;
+    --jr-panel: #112130;
+    --jr-inset: #0b1723;
+    --jr-line: #2a3d4b;
+    --jr-text: #edf4f7;
+    --jr-muted: #b1c1d1;
+    --jr-lime: #b8f348;
+    --jr-cyan: #59d0e0;
+    color: var(--jr-text);
+    font-size: 14px;
+    line-height: 1.55;
+}
+.jcalpro-radar *, .jcalpro-radar *::before, .jcalpro-radar *::after { box-sizing: border-box; }
+.jcalpro-radar [hidden] { display: none !important; }
+.jcalpro-radar-shell {
+    max-width: 1500px;
+    padding: clamp(18px, 3vw, 46px);
+    border: 1px solid var(--jr-line);
+    border-radius: 24px;
+    background: radial-gradient(ellipse at 0 0, #203839 0, transparent 50%), var(--jr-bg);
+}
+.jcalpro-radar h1, .jcalpro-radar h2, .jcalpro-radar p { margin: 0; color: inherit; }
+.jcalpro-radar h1 { padding: 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.15; font-weight: 750; letter-spacing: -.035em; }
+.jcalpro-radar h2 { font-size: 21px; font-weight: 650; line-height: 1.3; }
+.jcalpro-radar p { font-size: inherit; }
+.jcalpro-radar-header, .jcalpro-radar-brand, .jcalpro-radar-scan, .jcalpro-radar-table-head, .jcalpro-radar-chart-label, .jcalpro-radar-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.jcalpro-radar-header { align-items: flex-start; margin-bottom: 28px; }
+.jcalpro-radar-brand { justify-content: flex-start; }
+.jcalpro-radar-mark {
+    display: grid; place-items: center; flex: 0 0 66px; height: 66px;
+    border-radius: 17px; background: var(--jr-lime); color: #122000;
+    font-size: 38px; line-height: 1; font-weight: 800; box-shadow: 0 8px 30px #b8f32020;
+}
+.jcalpro-radar-kicker { color: var(--jr-lime); font-weight: 800; letter-spacing: .19em; font-size: 12px; }
+.jcalpro-radar-brand p { color: var(--jr-muted); margin-top: 5px; }
+.jcalpro-radar-version { border: 1px solid var(--jr-line); border-radius: 40px; color: var(--jr-muted); padding: 4px 11px; font: 12px/1.5 monospace; white-space: nowrap; }
+.jcalpro-radar-panel, .jcalpro-radar-empty, .jcalpro-radar-notice { margin: 0 0 18px; padding: clamp(16px, 2.5vw, 26px); border: 1px solid var(--jr-line); border-radius: 16px; background: var(--jr-panel); }
+.jcalpro-radar-scan p, .jcalpro-radar-empty p, .jcalpro-radar-muted { color: var(--jr-muted) !important; margin-top: 7px !important; }
+.jcalpro-radar-button { display: inline-block; border: 1px solid transparent; border-radius: 10px; background: var(--jr-lime); color: #142300; font-size: 14px; font-weight: 750; padding: 12px 18px; white-space: nowrap; cursor: pointer; }
+.jcalpro-radar-button:hover { background: #cef986; }
+.jcalpro-radar button:focus-visible, .jcalpro-radar a:focus-visible, .jcalpro-radar input:focus-visible, .jcalpro-radar-scroll:focus-visible { outline: 2px solid var(--jr-cyan); outline-offset: 4px; }
+.jcalpro-radar-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+.jcalpro-radar-stat { padding: 19px; min-width: 0; border: 1px solid var(--jr-line); border-radius: 14px; background: var(--jr-panel); }
+.jcalpro-radar-stat > span { font-size: 13px; color: var(--jr-muted); }
+.jcalpro-radar-stat > strong { display: block; margin: 8px 0; font-size: clamp(24px, 3vw, 36px); line-height: 1.2; letter-spacing: -.025em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.jcalpro-radar-stat p { color: var(--jr-muted); font-size: 12px; }
+.jcalpro-radar-accent { color: var(--jr-lime); }
+.jcalpro-radar-notice { border-left: 4px solid #ffd17d; color: #ffe1aa; }
+.jcalpro-radar-notice p + p { margin-top: 8px; }
+.jcalpro-radar-chart { display: grid; gap: 18px; margin-top: 24px; }
+.jcalpro-radar-chart-label { align-items: baseline; margin-bottom: 7px; }
+.jcalpro-radar-chart-label > span { font: 13px/1.5 Consolas, monospace; }
+.jcalpro-radar-chart-label strong { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.jcalpro-radar-break { overflow-wrap: anywhere; word-break: break-word; }
+.jcalpro-radar-track { height: 16px; background: var(--jr-inset); border-radius: 5px; overflow: hidden; border: 1px solid var(--jr-line); }
+.jcalpro-radar-bar { width: var(--jcalpro-radar-bar-width, 0%); height: 100%; border-radius: 4px; background: linear-gradient(90deg, #65b09d, var(--jr-lime)); }
+.jcalpro-radar-table-head { align-items: flex-start; margin-bottom: 20px; }
+.jcalpro-radar-controls { flex: 0 1 300px; display: grid; gap: 7px; min-width: 210px; }
+.jcalpro-radar-controls > label { color: var(--jr-muted); font-size: 13px; }
+.jcalpro-radar-controls input[type=search] { width: 100%; margin: 0; padding: 7px 10px; border: 1px solid var(--jr-line); border-radius: 8px; background: var(--jr-inset); color: var(--jr-text); }
+.jcalpro-radar-controls input[type=search]::placeholder { color: #95a9ba; }
+.jcalpro-radar-check { display: flex; align-items: center; gap: 5px; }
+.jcalpro-radar-check input[type=checkbox] { margin: 0 3px 0 0; }
+.jcalpro-radar-scroll { width: 100%; overflow-x: auto; border: 1px solid var(--jr-line); border-radius: 10px; }
+.jcalpro-radar-table { border-collapse: collapse; width: 100%; min-width: 700px; font-size: 13px; text-align: left; }
+.jcalpro-radar-table thead { background: var(--jr-inset); color: var(--jr-muted); }
+.jcalpro-radar-table th, .jcalpro-radar-table td { padding: 12px 11px; border-bottom: 1px solid var(--jr-line); vertical-align: middle; }
+.jcalpro-radar-table tbody th { font-family: Consolas, monospace; font-weight: 500; }
+.jcalpro-radar-table tbody tr:nth-child(even) { background: #0e1d29; }
+.jcalpro-radar-table tbody tr:last-child > * { border-bottom: 0; }
+.jcalpro-radar-table tbody tr:hover { background: #1a2d3b; }
+.jcalpro-radar-table .jcalpro-radar-numeric { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.jcalpro-radar-total { font-weight: 700; color: var(--jr-text); }
+.jcalpro-radar-tag { display: inline-block; margin: 3px 0 0 6px; padding: 2px 7px; border: 1px solid #706543; border-radius: 99px; color: #ffdb90; background: #382f21; font: 11px/1.5 system-ui, sans-serif; white-space: nowrap; }
+.jcalpro-radar-footnote { color: var(--jr-muted) !important; font-size: 12px !important; margin: 22px 0 !important; }
+.jcalpro-radar-footer { border-top: 1px solid var(--jr-line); padding-top: 17px; color: var(--jr-muted); font-size: 12px; align-items: flex-start; }
+.jcalpro-radar-footer a { color: var(--jr-lime); text-decoration: none; }
+.jcalpro-radar-footer a:hover { text-decoration: underline; }
+@media (max-width: 1200px) { .jcalpro-radar-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 782px) {
+    .jcalpro-radar-header, .jcalpro-radar-scan, .jcalpro-radar-table-head, .jcalpro-radar-footer { flex-wrap: wrap; }
+    .jcalpro-radar-controls { flex: 1 1 100%; min-width: 0; }
+    .jcalpro-radar-brand { gap: 10px; }
+    .jcalpro-radar-mark { flex-basis: 46px; height: 46px; font-size: 27px; border-radius: 12px; }
+}
+@media (max-width: 480px) { .jcalpro-radar-summary { grid-template-columns: minmax(0, 1fr); } }
