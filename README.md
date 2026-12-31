@@ -14,7 +14,7 @@ Table Radar makes it easy to spot unusually large database tables before investi
 
 ## Installation
 
-1. Download the installable `jcalpro-table-radar.zip` from the project's release assets when published.
+1. Download the latest installable ZIP from the [Releases page](https://github.com/jcalpro/jcalpro-table-radar/releases/latest).
 2. In WordPress, open Plugins → Add New Plugin → Upload Plugin.
 3. Select the ZIP, install, and activate.
 4. Open JCALPRO → Table Radar and click **Inspect tables**.
